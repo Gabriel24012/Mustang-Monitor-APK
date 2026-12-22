@@ -1,0 +1,18 @@
+Corrección 0.23: el intento con error common.sh no activó el parche. Se corrigieron los finales de línea del script Android, se verificaron los bytes dentro de la APK y se comprueba la copia de los tres scripts en el estéreo antes de iniciar. Instala 0.23 como actualización y repite la prueba.
+
+PX3 Bluetooth Probe 0.23 — prueba temporal de cinco minutos
+
+Corrección en prueba: detener y reiniciar BTSuite al cambiar gocsdk para que reabra el pseudoterminal actual; comprobar el descriptor real del puerto y los PID del daemon. No modifica la APK de fábrica. Usa el mismo candidato gocsdk de la prueba anterior, con un procedimiento nuevo de activación/restauración.
+
+1. Instala PX3BluetoothProbe-0.23.apk como actualización. Hazlo con el coche estacionado. El reinicio completo previo ya recuperó los iconos.
+2. Abre Probe y pulsa Probar adb root y verificar permisos. Debe aparecer ROOT CONFIRMADO.
+3. Pulsa Probar parche gocsdk durante 5 minutos. Espera la preparación (unos 20 segundos). Deben aparecer BTSUITE_PUERTO_VERIFICADO y PRUEBA_TEMPORAL_INICIADA_300_SEGUNDOS. Si no aparecen, consulta Ver resultado y comparte ese informe: no cuentes esa sesión como prueba válida.
+4. Durante esos cinco minutos alterna el panel original PX3 y Mustang Monitor; prueba al menos diez pausas de cinco segundos, reanudaciones y cambios de canción. Comprueba que ambos muestran conexión y que los controles funcionan. Si es posible, comprueba también una llamada sin conducir.
+5. Hay un corte previsto al activar la prueba y otro al restaurar el original. El objetivo es que BTSuite recupere el puerto y los estados en ambos cambios; aún requiere validación física.
+6. A los siete minutos desde el inicio pulsa Ver resultado de prueba gocsdk. Busca PRUEBA_TERMINADA, BTSUITE_PUERTO_VERIFICADO y ORIGINAL_RESTAURADO estado=running. Comprueba que ambos paneles sigan mostrando conexión tras restaurar.
+7. Pulsa Exportar registro completo de prueba (ZIP) y guárdalo en la USB. Comparte el ZIP y el resultado; incluye el momento de cualquier corte o desaparición del icono.
+
+Si aparece ERROR o el Bluetooth no se recupera, pulsa Restaurar gocsdk original ahora y espera unos 30 segundos. Si continúa el problema, reinicia completamente el estéreo. La prueba usa un montaje temporal y conserva /system sin reemplazar su archivo original. Todavía no es una instalación permanente ni una reparación validada en el hardware.
+
+Verificación local: compilación API 25 y firma compatibles con 0.21; seis simulaciones de flujo (éxito, reinicio del daemon, pérdida de puerto, fallo de montaje, fallo de parada, montaje preexistente); regresiones del analizador y estructura del candidato correctas. Las simulaciones no sustituyen la prueba Android/PX3.
+SHA-256 APK: C2AFA693C1B933517FB0F125FF85BC6452E6C276C29A6259D5352CF6FC3ECE39
