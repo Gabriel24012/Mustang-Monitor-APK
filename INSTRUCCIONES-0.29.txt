@@ -1,0 +1,12 @@
+PX3 Bluetooth Probe 0.29 — preparación autónoma
+
+La 0.28 se detuvo en APP_02 antes de iniciar el supervisor. La 0.29 prepara el respaldo y arranca el ensayo mediante una única solicitud root que deja un acuse local. Si ADB pierde la respuesta, se comprueba ese acuse y se reenvía como máximo una vez la misma sesión protegida contra duplicados. El parche y el temporizador real de cinco minutos se conservan.
+
+1. Instala 0.29 como actualización. Con el coche estacionado, reproduce música del teléfono.
+2. Pulsa una sola vez Iniciar prueba automática · 5 min. La preparación es autónoma. Si aparece MONTAJE_EXISTENTE, reinicia completamente el estéreo y comprueba el Bluetooth antes de otra prueba.
+3. Cuando aparezca PARCHE ACTIVO, prueba pausas y cambios de canción. Durante la prueba consulta el estado si lo deseas.
+4. Espera PRUEBA COMPLETADA y manda una foto. Si se muestra un error, abre Diagnósticos avanzados y Ver detalle técnico de la última prueba, o guarda el TXT completo. No repitas si hay un montaje o una sesión cuya ejecución es incierta.
+
+La prueba restaura el original. Hay cortes previstos al cambiar el ejecutable y al restaurarlo. Si persiste un montaje o el Bluetooth deja de recuperarse, reinicia completamente el estéreo. La reparación definitiva requiere verificar primero el resultado físico.
+
+SHA-256 APK: FCEEAEF88CA87512F21061880D3008F0F95BDFB7DAFADA423E9095F1E41EC745
