@@ -1,0 +1,12 @@
+PX3 Bluetooth Probe 0.30 — sesiones independientes y prueba automática
+
+La 0.29 comunicó que existía otra preparación. La nueva versión utiliza un directorio por sesión y un bloqueo de arranque que desaparece cuando Android reinicia por completo. Si el bloqueo existe, muestra la información disponible del propietario y el error del sistema.
+
+1. Reinicia completamente el estéreo una vez para cerrar cualquier supervisor de las versiones anteriores. Instala 0.30 como actualización.
+2. Con el coche estacionado, conecta el teléfono y reproduce música. Pulsa una sola vez Iniciar prueba automática · 5 min.
+3. Cuando aparezca PARCHE ACTIVO, prueba pausas y cambios de canción en ambos paneles. El estado se actualiza mientras Probe está abierto.
+4. Al terminar, manda una foto de la pantalla. Si hay error, guarda el TXT o copia el detalle técnico. No vuelvas a iniciar mientras se indique un montaje o una prueba activa.
+
+El mismo candidato experimental se prueba durante cinco minutos reales y se restaura el ejecutable original. El procedimiento requiere validar el resultado físico antes de una instalación permanente.
+
+SHA-256 APK: 328AA83CD9167A039ADF19F876D113FAA5DB24EE343896BD201A761C6FE332A0
